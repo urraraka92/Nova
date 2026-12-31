@@ -9,11 +9,16 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="gate"><div class="card"><div class="orb"></div><h1 id="gt"></h1><form id="gf"><input id="gi" maxlength="40" autocomplete="off"><input id="ge" type="email" placeholder="Adresse mail" aria-label="Adresse mail" autocomplete="email"><input id="gp" type="password" placeholder="Mot de passe (6 caractères min.)" aria-label="Mot de passe" minlength="6"><p id="err" role="alert"></p><button id="gb"></button><button type="button" id="cancel" hidden>Annuler</button><button type="button" id="sw" hidden></button></form></div></div>
 <div class="app">
+<aside><button type="button" id="np">+ Nouveau projet</button><nav id="plist" aria-label="Mes projets"></nav></aside>
 <main>
-<header><div class="orb"></div><div><h1>Nova</h1><p>Ton assistant de discussion</p></div></header>
+<header><div class="orb"></div><div><h1>Nova</h1><p>Ton assistant de discussion</p><p id="left"></p></div><button type="button" class="out" id="out">Déconnexion</button></header>
 <div id="log" aria-live="polite"></div>
-<form id="f"><input id="q" placeholder="Pose ta question" aria-label="Ta question" autocomplete="off"><button>Envoyer</button></form>
+<div id="prev" hidden><img id="pimg" alt="Photo à envoyer"><button type="button" id="del">Retirer</button></div>
+<input type="file" id="cam" accept="image/*" capture="environment" hidden><input type="file" id="gal" accept="image/*" hidden>
+<form id="f"><button type="button" id="plus" aria-label="Ajouter une photo" aria-expanded="false">+</button>
+<div id="menu" hidden><button type="button" id="bc">Prendre une photo</button><button type="button" id="bg">Choisir une photo</button></div><input id="q" placeholder="Pose ta question" aria-label="Ta question" autocomplete="off"><button>Envoyer</button></form>
 </main>
 </div>
 <script src="script.js"></script>
