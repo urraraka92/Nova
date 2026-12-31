@@ -30,3 +30,31 @@ h2{font-size:1rem;margin:18px 0 8px}
 .k button:hover{border-color:var(--accent)}
 @media(max-width:720px){.app{padding:8px}}
 @media(prefers-reduced-motion:reduce){.orb{animation:none}}
+body{background:radial-gradient(800px 500px at 10% 0,#7b61ff33,transparent),radial-gradient(700px 500px at 100% 100%,#21c7d933,transparent),var(--bg)}
+main,.card{box-shadow:0 24px 60px #2014604d}
+.m{animation:pop .25s ease-out;box-shadow:0 2px 8px #0000000f}
+.u{background:linear-gradient(135deg,#4b38e0,#7b45d8);color:#fff}
+form{position:relative;align-items:center}
+form button{min-height:46px;background:linear-gradient(135deg,#4b38e0,#7b45d8);color:#fff}
+form #plus{width:46px;flex:none;padding:0;font-size:1.6rem;background:var(--bg);color:var(--text);border:1px solid var(--line)}
+#menu{position:absolute;bottom:72px;left:14px;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px;box-shadow:0 12px 30px #0004}
+form #menu button{background:none;color:var(--text);text-align:left;padding:0 18px;font-weight:400}
+#prev{display:flex;gap:10px;align-items:center;padding:10px 16px}
+#prev img{height:64px;border-radius:12px}
+.m img{display:block;max-width:220px;border-radius:12px}
+#gate{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:20px;background:var(--bg)}
+.card{width:min(400px,100%);background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:32px;text-align:center}
+.card .orb{margin:0 auto 18px}
+.card form{flex-direction:column;align-items:stretch;border:0;padding:18px 0 0}
+.card input{flex:none}
+header .out{margin-left:auto;font-size:.8rem}
+[hidden]{display:none!important}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.app{max-width:1000px;grid-template-columns:220px 1fr}
+aside{display:flex;flex-direction:column;gap:12px;padding:14px}
+#plist{display:flex;flex-direction:column;gap:6px}
+#plist button{text-align:left;padding:8px 14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}
+#plist [aria-current=true],#np{background:var(--accent);color:var(--on);border:0}
+#np{padding:10px}
+.card #cancel{background:var(--bg);color:var(--text)}
+@media(max-width:720px){.app{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}aside{flex-direction:row;overflow-x:auto}#plist{flex-direction:row}#np{flex:none}#plist button{max-width:160px}}
